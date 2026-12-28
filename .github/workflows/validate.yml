@@ -1,0 +1,41 @@
+name: Validate
+
+on:
+  push:
+  pull_request:
+  schedule:
+    # Home Assistant releases once a month; this tells whether the integration still fits.
+    - cron: "0 5 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  hassfest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: home-assistant/actions/hassfest@master
+
+  marketplace:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: hacs/action@main
+        with:
+          category: integration
+          # No license has been chosen, and the brigade's own screenshots do not belong here.
+          ignore: license images
+
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+      - run: pip install pytest-homeassistant-custom-component ruff
+      # The test helpers patch the Bluetooth library in the version that belongs to this core.
+      - run: pip install "$(python -c 'import json, pathlib, homeassistant as h; print(next(r for r in json.loads((pathlib.Path(h.__path__[0]) / "components/bluetooth/manifest.json").read_text())["requirements"] if r.startswith("habluetooth")))')"
+      - run: ruff check .
+      - run: pytest -q

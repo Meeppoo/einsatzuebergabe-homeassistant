@@ -1,0 +1,37 @@
+{
+  "entity": {
+    "binary_sensor": {
+      "running": {
+        "default": "mdi:fire-truck"
+      },
+      "sending": {
+        "default": "mdi:send"
+      },
+      "assigning": {
+        "default": "mdi:truck-check"
+      }
+    },
+    "event": {
+      "operation": {
+        "default": "mdi:alarm-light"
+      }
+    },
+    "sensor": {
+      "keyword": {
+        "default": "mdi:alarm-light"
+      },
+      "responding": {
+        "default": "mdi:fire-truck"
+      },
+      "fault": {
+        "default": "mdi:alert-circle-outline"
+      },
+      "waiting": {
+        "default": "mdi:tray-full"
+      },
+      "version": {
+        "default": "mdi:puzzle"
+      }
+    }
+  }
+}

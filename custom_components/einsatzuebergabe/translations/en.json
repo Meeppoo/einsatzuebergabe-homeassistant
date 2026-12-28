@@ -1,0 +1,104 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Einsatzübergabe",
+        "description": "Enter this address in the browser extension on the monitor PC, under “6. Home Assistant”:\n\n```\n{url}\n```\n\nA triple click selects all of it. Press “OK” here first, then “Test senden” there. The address works like a password and only within your own network."
+      },
+      "reconfigure": {
+        "title": "Show address",
+        "description": "This address belongs in the browser extension on the monitor PC, under “6. Home Assistant”:\n\n```\n{url}\n```\n\nWhoever knows it can trigger alarms within your network. For a new address delete this entry and add it again."
+      }
+    },
+    "abort": {
+      "shown": "Nothing was changed."
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "connection": {
+        "name": "Connection"
+      },
+      "running": {
+        "name": "Operation running"
+      },
+      "problem": {
+        "name": "Problem"
+      },
+      "monitor": {
+        "name": "EinsatzMonitor"
+      },
+      "realtime": {
+        "name": "Monitor realtime connection"
+      },
+      "app": {
+        "name": "Incident documentation"
+      },
+      "update": {
+        "name": "Extension update"
+      },
+      "sending": {
+        "name": "Create incidents"
+      },
+      "assigning": {
+        "name": "Assign vehicles"
+      }
+    },
+    "event": {
+      "operation": {
+        "name": "Operation",
+        "state_attributes": {
+          "event_type": {
+            "state": {
+              "alarm": "Alarm",
+              "vehicle": "Vehicle responding",
+              "update": "Operation changed",
+              "end": "Operation ended",
+              "test": "Test"
+            }
+          }
+        }
+      }
+    },
+    "sensor": {
+      "keyword": {
+        "name": "Keyword"
+      },
+      "responding": {
+        "name": "Responding vehicles"
+      },
+      "fault": {
+        "name": "Cause of the problem",
+        "state": {
+          "none": "None",
+          "access": "Browser denies access to the monitor",
+          "internal": "Internal error of the extension",
+          "format": "Monitor delivers an unknown format",
+          "login": "Monitor not signed in",
+          "silent": "Nothing arrives from the monitor",
+          "realtime": "Monitor without realtime connection",
+          "check": "Incident needs a manual check",
+          "app": "Delivery to the incident documentation fails",
+          "mapping": "Field mapping does not fit",
+          "vehicles": "Vehicles not delivered",
+          "other": "Other, see the extension"
+        }
+      },
+      "waiting": {
+        "name": "Waiting incidents"
+      },
+      "monitor_seen": {
+        "name": "Monitor last read"
+      },
+      "delivered": {
+        "name": "Last delivered"
+      },
+      "version": {
+        "name": "Extension version"
+      },
+      "last_message": {
+        "name": "Last message"
+      }
+    }
+  }
+}

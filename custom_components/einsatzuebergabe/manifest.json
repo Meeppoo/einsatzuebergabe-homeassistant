@@ -1,0 +1,14 @@
+{
+  "domain": "einsatzuebergabe",
+  "name": "Einsatzübergabe",
+  "categories": ["computers_network.monitoring"],
+  "codeowners": ["@Meeppoo"],
+  "config_flow": true,
+  "connectivity": ["network"],
+  "dependencies": ["webhook"],
+  "documentation": "https://github.com/Meeppoo/einsatzuebergabe-homeassistant",
+  "integration_type": "service",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/Meeppoo/einsatzuebergabe-homeassistant/issues",
+  "version": "1.0.0"
+}

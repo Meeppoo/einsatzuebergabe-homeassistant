@@ -1,0 +1,104 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Einsatzübergabe",
+        "description": "Diese Adresse in der Browser-Extension auf dem Monitor-PC unter „6. Home Assistant“ eintragen:\n\n```\n{url}\n```\n\nEin Dreifachklick markiert sie ganz. Zuerst hier „OK“ drücken, dann dort „Test senden“. Die Adresse wirkt wie ein Passwort und gilt nur im eigenen Netz."
+      },
+      "reconfigure": {
+        "title": "Adresse anzeigen",
+        "description": "Diese Adresse gehört in die Browser-Extension auf dem Monitor-PC, unter „6. Home Assistant“:\n\n```\n{url}\n```\n\nWer sie kennt, kann im eigenen Netz Alarme auslösen. Für eine neue Adresse den Eintrag löschen und neu anlegen."
+      }
+    },
+    "abort": {
+      "shown": "Es wurde nichts geändert."
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "connection": {
+        "name": "Verbindung"
+      },
+      "running": {
+        "name": "Einsatz läuft"
+      },
+      "problem": {
+        "name": "Störung"
+      },
+      "monitor": {
+        "name": "EinsatzMonitor"
+      },
+      "realtime": {
+        "name": "Echtzeitverbindung des Monitors"
+      },
+      "app": {
+        "name": "Einsatzdokumentation"
+      },
+      "update": {
+        "name": "Update der Extension"
+      },
+      "sending": {
+        "name": "Einsätze anlegen"
+      },
+      "assigning": {
+        "name": "Fahrzeuge zuteilen"
+      }
+    },
+    "event": {
+      "operation": {
+        "name": "Einsatz",
+        "state_attributes": {
+          "event_type": {
+            "state": {
+              "alarm": "Alarm",
+              "vehicle": "Fahrzeug rückt aus",
+              "update": "Einsatz geändert",
+              "end": "Einsatz beendet",
+              "test": "Test"
+            }
+          }
+        }
+      }
+    },
+    "sensor": {
+      "keyword": {
+        "name": "Stichwort"
+      },
+      "responding": {
+        "name": "Ausgerückte Fahrzeuge"
+      },
+      "fault": {
+        "name": "Ursache der Störung",
+        "state": {
+          "none": "Keine",
+          "access": "Browser erlaubt den Zugriff auf den Monitor nicht",
+          "internal": "Interner Fehler der Extension",
+          "format": "Monitor liefert ein unbekanntes Format",
+          "login": "Monitor nicht angemeldet",
+          "silent": "Vom Monitor kommt nichts an",
+          "realtime": "Monitor ohne Echtzeitverbindung",
+          "check": "Einsatz von Hand prüfen",
+          "app": "Übergabe an die Einsatzdokumentation gestört",
+          "mapping": "Zuordnung der Felder passt nicht",
+          "vehicles": "Fahrzeuge nicht übergeben",
+          "other": "Andere, siehe Extension"
+        }
+      },
+      "waiting": {
+        "name": "Wartende Einsätze"
+      },
+      "monitor_seen": {
+        "name": "Monitor zuletzt gelesen"
+      },
+      "delivered": {
+        "name": "Zuletzt übergeben"
+      },
+      "version": {
+        "name": "Version der Extension"
+      },
+      "last_message": {
+        "name": "Letzte Meldung"
+      }
+    }
+  }
+}
