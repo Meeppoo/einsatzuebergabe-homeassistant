@@ -24,8 +24,8 @@ jobs:
       - uses: hacs/action@main
         with:
           category: integration
-          # No license has been chosen, and the brigade's own screenshots do not belong here.
-          ignore: license images
+          # Screenshots are not needed for a custom repository.
+          ignore: images
 
   tests:
     runs-on: ubuntu-latest

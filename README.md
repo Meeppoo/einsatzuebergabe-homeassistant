@@ -107,3 +107,7 @@ Wer ein Tor bewegt, braucht eine Lichtschranke: Der Monitor meldet den Status ei
 
 `pip install pytest-homeassistant-custom-component ruff`, dann `pytest` und `ruff check .`. Version in `manifest.json` erhöhen und ein
 Release mit demselben Tag (`v1.0.0`) veröffentlichen; erst das sehen die Installationen.
+
+## Lizenz
+
+[MIT](LICENSE)
