@@ -12,7 +12,7 @@ Dies ist kein Angebot der Feuersoftware GmbH und nicht mit ihr verbunden. **Kein
 
 Home Assistant 2026.11 oder neuer:
 
-1. **Einstellungen → Marketplace → Über Link hinzufügen** (Add from link), dort `Meeppoo/einsatzuebergabe-homeassistant` eintragen.
+1. **Einstellungen → Marketplace → Über Link hinzufügen** (Add from link), dort `me3p/einsatzuebergabe-homeassistant` eintragen.
    Home Assistant fragt dafür nach einem GitHub-Konto.
 2. „Einsatzübergabe“ öffnen und installieren.
 
